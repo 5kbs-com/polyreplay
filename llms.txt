@@ -1,16 +1,7 @@
 # PolyReplay
 
-> Play PlayStation 1 games in your browser. Save games, use memory cards and connect with another player online.
+> Bring your own PlayStation 1 BIOS and game files. Play with a controller and save progress to a local memory card.
 
-The product page links to the emulator on 5KBS. Games are supplied by the user.
-
-## Pages
-
-- [Home](https://polyreplay.kio.run/)
-- [Trang chủ](https://polyreplay.kio.run/vi/)
-
-## Resources
-
-- [Site map](https://polyreplay.kio.run/sitemap.xml)
-- [PolyReplay page lookup](https://polyreplay.kio.run/skills/polyreplay-pages/SKILL.md)
-- [5KBS](https://www.5kbs.com/)
+- [Open the app](https://www.5kbs.com/en/app/polyreplay)
+- [Tiếng Việt](https://polyreplay.kio.run/vi/)
+- [5KBS](https://www.5kbs.com/en/app/polyreplay)
