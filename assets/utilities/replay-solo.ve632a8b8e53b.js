@@ -1,0 +1,1 @@
+(()=>{const e=async()=>{throw new Error("Multiplayer is available on 5KBS.")},o=System.utilities.engines;o.padReplayNetwork=o.polyReplayNetwork=()=>Object.freeze({role:null,active:!1,connected:!1,code:"",stop(){},host:e,join:e})})();
